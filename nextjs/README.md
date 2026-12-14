@@ -43,7 +43,7 @@ All of the Sequential code is in [`app/sequential.tsx`](app/sequential.tsx). The
 The component is the [install snippet](https://www.usesequential.com/docs/install) as two plain `<script>` tags. The layout renders it inside `<head>`, so both tags are in the server HTML:
 
 1. **The stub** (`id="sequential-stub"`, inline). It creates `window.sequential`. Calls made before the SDK loads are queued, and the SDK replays them in order.
-2. **The SDK** (`id="sequential-sdk"`, `async`), from `https://cdn.usesequential.com/sdk/sequential/v1/sequential.js`, with `data-key`, `data-api` and, when there is one, `data-release`.
+2. **The SDK** (`id="sequential-sdk"`, `async`), from `https://cdn.usesequential.com/sdk/sequential/v1/sequential.min.js`, with `data-key`, `data-api` and, when there is one, `data-release`.
 
 The SDK has no `init()` call. It finds its own `<script>` tag (`document.currentScript`, or else the last `script[data-key]` on the page) and reads its settings from the `data-*` attributes.
 

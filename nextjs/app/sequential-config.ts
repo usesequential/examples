@@ -2,7 +2,7 @@
 // fixed at build time, so change them and build again.
 
 export const DEFAULT_SEQUENTIAL_API = 'https://api.usesequential.com';
-export const SEQUENTIAL_SDK_SRC = 'https://cdn.usesequential.com/sdk/sequential/v1/sequential.js';
+export const SEQUENTIAL_SDK_SRC = 'https://cdn.usesequential.com/sdk/sequential/v1/sequential.min.js';
 
 export interface SequentialConfig {
   /** The project's "sequential" ingest key (sq_sequential_...). Null when it is not set. */

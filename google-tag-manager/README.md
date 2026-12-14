@@ -30,7 +30,7 @@ m=['capture','identify','account','register','unregister','reset','optOut','optI
 for(var i=0;i<m.length;i++)(function(n){s[n]=function(){q.push([n,arguments])}})(m[i]);
 s.flush=function(){q.push(['flush',arguments]);return typeof Promise=='function'?Promise.resolve():{then:function(f){if(f)f()}}}})(window);
 </script>
-<script async src="https://cdn.usesequential.com/sdk/sequential/v1/sequential.js"></script>
+<script async src="https://cdn.usesequential.com/sdk/sequential/v1/sequential.min.js"></script>
 ```
 
 | Setting | Required | What it is |
